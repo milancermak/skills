@@ -34,6 +34,17 @@ The example illustrates contextual meanings; derive the actual terms and context
 - When a code name conflicts with product language, record the mapping and any known limits. Do not infer a product restriction from a historical identifier.
 - Link the strongest relevant source or decision. Keep provenance compact; do not copy transcripts into the glossary or publish private chat links in public artifacts.
 
+## Link related definitions
+
+Add same-document links as part of every glossary build or update. Review all Meaning cells when introducing links. On later updates, review changed meanings and existing uses of any term, alias, or anchor affected by the change.
+
+- Link the first clear use of each other glossary concept in a Meaning cell to the entry that defines it. Include established aliases and inflections when they carry that meaning. Preserve the displayed wording and formatting.
+- Resolve the sense from the whole phrase and its context. When terms overlap, prefer the most specific phrase. For duplicate terms, check the namespace, qualifier, or role against the target definition. Leave ambiguous or generic uses as plain text. A text search can find candidates but cannot choose their targets.
+- Reuse stable entry anchors. For GitHub-style tables, put an explicit anchor in the defining row's Term cell, such as `<a name="term-editing-session"></a>`. Use distinct, context-qualified anchors for different senses. Preserve existing anchor IDs across reordering and routine wording edits. If the renderer strips inline anchors, use a supported entry-level anchor such as a distinct heading.
+- Keep source citations and existing formatting intact. Check that every fragment resolves to exactly one definition, that it points to the intended sense, and that the edit introduced no self-links or nested links. Render representative links when possible.
+
+For example, in a definition about reconnecting a text editor, link `[editing session](#term-editing-session)`. Leave a bare "session" unlinked when the surrounding text could mean editing or authentication.
+
 ## Resolve ambiguity proportionately
 
 Ask a focused question when choosing a meaning would change behavior or override a settled definition. Explain the concrete consequence and, where useful, offer plausible interpretations. Continue independent entries while the answer is pending.
