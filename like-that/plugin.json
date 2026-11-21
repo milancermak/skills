@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "like-that",
+  "version": "0.1.0",
+  "description": "Local visual preference reviews and versioned prototype feedback in your existing agent chat.",
+  "keywords": ["design", "local", "visual-feedback"],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/like-that/SKILL.md",
+      "interface": {
+        "displayName": "Like That",
+        "shortDescription": "Explore and refine a visual direction locally",
+        "category": "Productivity"
+      }
+    }
+  }
+}

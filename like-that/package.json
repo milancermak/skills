@@ -1,0 +1,27 @@
+{
+  "name": "like-that-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local visual preference review and agent evidence workflow",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node bin/like-that.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "bundle": "node scripts/bundle.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "2.1.2",
+    "@modelcontextprotocol/server": "2.4.0",
+    "sharp": "0.35.5",
+    "ws": "^8.18.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/ext-apps": "2.0.4",
+    "ajv": "8.20.0"
+  }
+}

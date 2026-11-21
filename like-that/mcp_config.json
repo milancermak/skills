@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "like_that": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/bin/like-that.mjs",
+        "--mcp",
+        "--data-dir",
+        "${PLUGIN_DATA}"
+      ]
+    }
+  }
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>Like That</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <a class="wordmark" href="#" aria-label="Like That home"><span class="wordmark-accent">l</span>ike <span class="wordmark-accent">t</span>hat</a>
+    <nav class="topbar" aria-label="Review views">
+      <div class="view-navigation"><button id="settings-open" class="quiet" type="button" aria-label="Goal">Goal</button><div class="tabs" role="tablist"><button role="tab" id="inspiration-tab" aria-selected="true" aria-controls="review-panel">Inspiration <span id="ref-count"></span></button><button role="tab" id="prototype-tab" aria-selected="false" aria-controls="review-panel">Prototype <span id="revision-count"></span></button></div></div>
+      <div class="header-actions"><button id="open-browser" class="quiet" type="button" hidden aria-label="Open in native browser" title="Open in native browser">Browser ↗</button><button id="import-open" class="secondary" aria-label="Import images from this computer">Import <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7V5.5A1.5 1.5 0 0 1 4.5 4H9l2 2h8.5A1.5 1.5 0 0 1 21 7.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5V7Zm0 2h18" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+    </nav>
+  </header>
+  <main class="content-grid">
+    <div id="fatal" class="error-panel" hidden role="alert"></div>
+    <div id="import-error" class="inline-error" hidden role="alert"></div>
+    <div id="workspace" class="workspace">
+      <section id="review-panel" role="tabpanel" aria-labelledby="inspiration-tab" class="review-column">
+        <div id="prototype-bar" class="prototype-bar" hidden><div id="prototype-controls" class="prototype-controls" hidden><label class="sr-only" for="revision-select">Prototype revision</label><select id="revision-select"></select><label class="sr-only" for="screenshot-select">Screenshot</label><select id="screenshot-select"></select><a id="live-toggle" class="secondary" target="_blank" rel="noopener noreferrer" aria-label="Open interactive prototype in a new tab" title="Open interactive prototype in a new tab">Open prototype ↗</a></div></div>
+        <div class="canvas-shell">
+        <div id="stage" class="stage" tabindex="0" role="region" aria-label="Design image">
+          <div id="empty-state" class="empty-state"><div class="empty-glyph" aria-hidden="true">↗</div><h2 id="empty-title">Waiting for inspiration</h2><div class="empty-actions"><button id="discover-more" class="secondary" type="button">Find inspiration</button><a id="discovery-handoff" class="secondary" hidden>Continue</a><button id="empty-import" class="primary">Import references</button></div></div>
+          <div id="image-frame" class="image-frame" hidden><img id="reference-image" alt="" draggable="false"><div id="region-overlay" class="region-overlay" aria-label="Image annotations"></div><div id="draft-rectangle" class="draft-rectangle" hidden></div></div>
+          <iframe id="live-preview" title="Live prototype" sandbox="allow-scripts allow-forms allow-popups" referrerpolicy="no-referrer" hidden></iframe>
+          <div id="media-error" class="stage-error" hidden role="alert"></div>
+        </div>
+          <div class="canvas-actions">
+            <div id="toolbar-tools" class="toolbar-tools" hidden><button id="annotate" class="secondary" aria-pressed="false">Annotate <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.75" stroke-dasharray="3 3"/></svg></button></div>
+            <div id="image-toolbar" class="image-toolbar" role="group" aria-label="Image zoom" hidden><label id="zoom-title" for="zoom-slider">Zoom</label><input id="zoom-slider" type="range" min="1" max="300" step="any" value="100"><output id="zoom-label" class="numeric" for="zoom-slider">100%</output></div>
+          </div>
+        </div>
+      </section>
+      <aside id="history-panel" class="session-rail" aria-label="Feedback">
+        <div class="rail-cell">
+          <div id="review-controls" class="review-controls" hidden>
+            <section id="region-editor" class="annotation-editor" aria-labelledby="region-dialog-title" hidden>
+              <form id="region-form" class="annotation-editor-form">
+                <div class="annotation-editor-heading"><h2 id="region-dialog-title">Add annotation</h2><button id="annotation-close" class="icon-button" type="button" aria-label="Close annotation">×</button></div>
+                <div class="annotation-editor-body"><div id="region-preview-crop" class="annotation-preview-crop"><img id="region-preview" alt="Selected area"></div><div class="annotation-fields"><label class="sr-only" for="region-text">Annotation note</label><textarea id="region-text" rows="3" placeholder="What about this part?"></textarea></div></div>
+                <p id="region-error" class="inline-error" hidden role="alert"></p>
+                <div class="annotation-editor-actions"><button id="region-delete" class="text-button danger" type="button" hidden>Delete</button><button id="annotation-save" type="submit" class="primary">Save</button></div>
+              </form>
+            </section>
+            <span id="save-status" class="sr-only" role="status"></span>
+            <div class="guidance-composer"><label class="sr-only" for="notes">Feedback for your model</label><textarea id="notes" placeholder="Add your feedback…" rows="2"></textarea></div>
+            <section id="annotations-section" class="annotations-section" aria-labelledby="annotations-title" hidden><h2 id="annotations-title">Annotations</h2><ol id="regions" class="regions" aria-label="Annotations"></ol></section>
+            <div id="review-error" class="inline-error" hidden role="alert"></div>
+            <footer id="review-actions" class="review-actions" hidden>
+              <button id="skip" class="secondary" type="button">Skip →</button>
+              <button id="save-next" class="secondary" type="button" disabled>Save &amp; next →</button>
+            </footer>
+          </div>
+          <section id="current-feedback" class="feedback-group" aria-label="Current feedback">
+            <header class="submission-bar">
+              <div class="submission-heading">
+                <button id="submit" class="primary" type="button" hidden disabled>Start prototyping ↗</button>
+              </div>
+              <p id="submission-error" class="inline-error" role="alert" hidden></p>
+            </header>
+            <ol id="reviewed-list" class="reviewed-list" role="list"></ol>
+          </section>
+        </div>
+        <div class="rail-cell">
+          <details id="applied-feedback" class="feedback-group archived-feedback" hidden>
+            <summary>Applied feedback</summary>
+            <ol id="applied-list" class="reviewed-list" role="list"></ol>
+          </details>
+          <details class="revisions-details"><summary>Revisions</summary><ol id="batches" class="batches"></ol><p id="no-batches" class="quiet-empty">No submitted feedback.</p></details>
+          <div id="discovery-status" class="discovery-status" role="status" hidden><span id="discovery-label"></span><a id="discovery-open" class="secondary" hidden>Continue</a></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <dialog id="feedback-preview" class="feedback-preview" closedby="any" aria-labelledby="feedback-preview-title">
+    <header class="feedback-preview-header">
+      <h2 id="feedback-preview-title"></h2>
+      <form method="dialog"><button type="submit" class="icon-button" aria-label="Close feedback preview" autofocus>×</button></form>
+    </header>
+    <div id="feedback-preview-media" class="feedback-preview-media"></div>
+    <div id="feedback-preview-copy" class="feedback-preview-copy"></div>
+  </dialog>
+  <input id="file-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif,.png,.jpg,.jpeg,.webp,.gif" multiple hidden>
+  <dialog id="settings-dialog" aria-labelledby="goal-title"><div class="dialog-header"><h2 id="goal-title">Goal</h2><button class="icon-button" data-close="settings-dialog" aria-label="Close goal">×</button></div><p id="session-brief" class="session-brief"></p></dialog>
+</body>
+</html>

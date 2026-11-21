@@ -1,0 +1,11 @@
+# Local runtime and evidence
+
+The plugin starts `bin/like-that.mjs --mcp` through standard MCP stdio. The launcher starts or reuses one bundled local service for the prebuilt browser UI and HTTP MCP endpoint on `127.0.0.1:47321`. It verifies identity and data-directory authorization before reuse. This service outlives an individual inference/MCP connection; `--stop` stops it explicitly. `LIKE_THAT_PORT` selects a different stable port.
+
+`LIKE_THAT_DATA_DIR` or the host's `PLUGIN_DATA` selects persistent storage; the default is `~/Library/Application Support/Like That`. The data directory is outside the installed skill. It contains SQLite evidence, exact image files and a local service key. Updates must not overwrite it. Plain session URLs open directly without browser authentication. Browser requests explicitly identify their session; media must belong to that session. The service binds only to loopback and rejects foreign Host/Origin headers and cross-origin Fetch Metadata, including other local ports. Anonymous mutations require the exact local Origin. MCP, session creation/listing, chat binding and shutdown remain owner-authorized. Previews run on another loopback origin.
+
+For an existing session, `get_session` reads state. `bind_session` changes an agent binding only on explicit handoff to the verified exact chat.
+
+The first build's actual Desktop proof is recorded in [host proof](../../../docs/host-proof.md). Desktop `0.167.0-alpha.3.2` owns the intended chat through internal stdio. The reachable `0.167.1` daemon is another running instance and reports that chat not loaded. This build therefore has no evidence of live tool refresh, image visibility or automatic active/idle delivery in that Desktop chat. A restart is not a demonstrated remedy for a missing supported control endpoint. The user authorized an optional exact-chat draft deep link, and verified that it opens the correct chat's unsent composer on this installed app. Its route, OS handler and actual draft behavior are verified; sending and receipt remain separate.
+
+Required capability failures retain reviews/batches and give a precise recovery action. Do not claim setup is complete because standalone MCP tests passed. See the bundle's validation report for the current measured status.

@@ -1,0 +1,1928 @@
+{
+  "checked_date": "2026-11-11",
+  "core_source_count": 53,
+  "core_weighted_total": 53,
+  "component_libraries_counted": 0,
+  "batches": [
+    {
+      "name": "First batch",
+      "count": 23,
+      "registry": "design-inspiration-sources.json"
+    },
+    {
+      "name": "30 additional sources",
+      "count": 30,
+      "registry": "design-inspiration-sources-30-more.json"
+    }
+  ],
+  "workflow_assumption": "Computer use on the user’s computer is the primary discovery path. Plain HTTP failures do not disqualify normal browser access.",
+  "sources": [
+    {
+      "name": "CollectUI",
+      "url": "https://collectui.com/",
+      "browse_url": "https://collectui.com/designs/chat-layout-ui-design-inspiration",
+      "additional_browse_urls": [
+        "https://collectui.com/designs/direct-messaging-ui-design-inspiration",
+        "https://collectui.com/designs/inbox-ui-design-inspiration"
+      ],
+      "coverage": "Curated UI screenshots and videos: web, mobile, chat, components, motion, branding and print",
+      "navigation": "Extensive public category links, designer profiles and numbered pagination. Search control visible; arbitrary keyword search route not established.",
+      "access": "Live Firefox homepage and Chat Layout category rendered without account or payment.",
+      "sample_page_url": "https://collectui.com/designs/chat-layout-ui-design-inspiration",
+      "sample_media_url": "https://cdn.collectui.com/amplify_video/2118073785794347008/vid/avc1/1318x988/RWjjKk-HPzd4BMFG-optimized-thumbnail.jpg",
+      "sample_video_url": "https://cdn.collectui.com/amplify_video/2118073785794347008/vid/avc1/1318x988/RWjjKk-HPzd4BMFG-optimized.mp4",
+      "media_verification": {
+        "status": 206,
+        "content_type": "image/jpeg",
+        "browser_loaded": true,
+        "width": 1318,
+        "height": 988,
+        "video_status": 206,
+        "video_content_type": "video/mp4",
+        "video_browser_ready_state": 4,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 1318,
+          "height": 988,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Plain text reader can miss client-rendered cards. Extract video.currentSrc, video.poster and source.src; ignore avatar and sponsor images. Some supplied poster URLs end in .mp4; use actual MIME and load checks. No per-shot CollectUI detail URL established for the sampled card; category page preserves discovery context.",
+      "evidence_urls": [
+        "https://collectui.com/",
+        "https://collectui.com/designs/chat-layout-ui-design-inspiration"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "browser needed for client-rendered gallery; public CDN media after rendering",
+      "computer_use_assessment": "Catalogue and representative image verified in live Firefox. Client rendering or raw-request restrictions are not a rejection reason for this workflow.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Layers",
+      "url": "https://layers.to/",
+      "browse_url": "https://layers.to/explore",
+      "coverage": "web UI, mobile UI, components, micro-interactions, branding",
+      "navigation": "Public feed and search field; category buttons include mobile, dashboard, card, modal and micro-interaction. Stable keyword URL not established.",
+      "access": "Public feed and chat shot detail returned 200 without login.",
+      "sample_page_url": "https://layers.to/layers/cmwag183r0013t90i4etkqhd6-mailmind-ai-chat",
+      "sample_media_url": "https://layers-r2.com/dee52fc7-ab6c-4f7c-bd9b-8975d6de2831--original-bcee6bb076c72080522905fddc15ac44.webp",
+      "media_verification": {
+        "name": "Layers",
+        "url": "https://layers-r2.com/dee52fc7-ab6c-4f7c-bd9b-8975d6de2831--original-bcee6bb076c72080522905fddc15ac44.webp",
+        "http": 200,
+        "content_type": "image/webp",
+        "bytes_sampled": 512,
+        "magic_hex": "52494646ca9e000057454250",
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 1905,
+          "height": 1429,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Some detail media appears only in metadata before client rendering. Parse og:image as a fallback; search/filter interaction may need a browser.",
+      "evidence_urls": [
+        "https://layers.to/",
+        "https://layers.to/explore",
+        "https://layers.to/layers/cmwag183r0013t90i4etkqhd6-mailmind-ai-chat"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "A",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Dribbble",
+      "url": "https://dribbble.com/",
+      "browse_url": "https://dribbble.com/search/chat",
+      "coverage": "web UI, mobile UI, components, animation, branding, print",
+      "navigation": "Keyword search, related tags, design disciplines, color and time filters.",
+      "access": "Search and shot pages readable without login in web reader; no payment needed for previews.",
+      "sample_page_url": "https://dribbble.com/shots/26891744-AI-Chat-Interface-in-Dark-Theme",
+      "sample_media_url": "https://cdn.dribbble.com/userupload/46086351/file/8919c92843fd14c3bb395b0633a16820.jpg?resize=400x0",
+      "media_verification": {
+        "name": "Dribbble",
+        "url": "https://cdn.dribbble.com/userupload/46086351/file/8919c92843fd14c3bb395b0633a16820.jpg?resize=400x0",
+        "http": 206,
+        "content_type": "image/jpeg",
+        "bytes_sampled": 512,
+        "magic_hex": "ffd8ffe100bc457869660000",
+        "access_control_allow_origin": null,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 400,
+          "height": 300,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Raw HTTP request received 202 bot challenge. Use indexed search or interactive browser for discovery. Original design/source files are separate from preview images.",
+      "evidence_urls": [
+        "https://dribbble.com/",
+        "https://dribbble.com/search/chat",
+        "https://dribbble.com/shots/26891744-AI-Chat-Interface-in-Dark-Theme"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "B",
+      "computer_use_assessment": "Strong candidate for interactive visual search. Public search/shot access and browser image load verified; raw HTTP challenge does not establish a computer-use blocker. Full local-browser search flow not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "UI Patterns",
+      "url": "https://ui-patterns.com/explore",
+      "browse_url": "https://ui-patterns.com/patterns/direct-messaging",
+      "coverage": "real web interfaces, screenshots, interaction patterns",
+      "navigation": "Search screenshots, source-domain filter, pattern categories; explicit Chat pattern.",
+      "access": "Public screenshot archive and pattern pages without signup or payment. Paid physical/digital card decks are separate.",
+      "sample_page_url": "https://ui-patterns.com/patterns/direct-messaging#screenshot-18237",
+      "sample_media_url": "https://ui-patterns.com/uploads/image/file/3894/web_Screen_Shot_2016-04-27_at_23.42.34.webp",
+      "additional_media_urls": [],
+      "media_verification": {
+        "status": 200,
+        "content_type": "image/webp",
+        "bytes": 35344,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 1000,
+          "height": 555,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Some pattern illustrations are old: tested Facebook example is from 2016; use newer archive entries when currency matters. Public access is not a reuse licence.",
+      "evidence_urls": [
+        "https://ui-patterns.com/",
+        "https://ui-patterns.com/explore",
+        "https://ui-patterns.com/patterns/direct-messaging"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "High: normal HTML, text labels, ordinary image src URLs. Gallery filters add client-side interaction but initial examples are prerendered.",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Inspo",
+      "url": "https://inspomcp.dev/screens",
+      "browse_url": "https://inspomcp.dev/screens?industry=saas",
+      "coverage": "real production websites, desktop captures, mobile captures, full-page screenshots",
+      "navigation": "Search styles, brands, fonts or URL; industry/style/mood/color/structure/mode filters; paginated archive; mobile pairs.",
+      "access": "Archive and example detail page were public without signup/payment. Official homepage advertises 832 sites and 2320 screens.",
+      "sample_page_url": "https://inspomcp.dev/screens/northmail-app",
+      "sample_media_url": "https://0nme3pk5am3urwa9.public.blob.vercel-storage.com/captures/northmail-app/hero.png?v=1789053221",
+      "additional_media_urls": [
+        "https://0nme3pk5am3urwa9.public.blob.vercel-storage.com/captures/northmail-app/mobile.png?v=1789050094",
+        "https://0nme3pk5am3urwa9.public.blob.vercel-storage.com/captures/northmail-app/full.png?v=1789053221"
+      ],
+      "media_verification": {
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 131621,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 1440,
+          "height": 900,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Mostly websites and landing pages, rather than authenticated app interiors; original site authors retain their work.",
+      "evidence_urls": [
+        "https://inspomcp.dev/",
+        "https://inspomcp.dev/screens",
+        "https://inspomcp.dev/screens/northmail-app",
+        "https://inspomcp.dev/mcp"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "High: descriptive image alt text, direct public image URLs, inspectable detail pages and an advertised MCP interface. MCP not installed or exercised.",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "One Page Love",
+      "url": "https://onepagelove.com/",
+      "browse_url": "https://onepagelove.com/sections",
+      "coverage": "Websites, mobile previews, individual page sections, motion",
+      "navigation": "Search plus genre, style, colour, typeface and feature taxonomies; public MCP free during beta/no account or API key",
+      "access": "No paywall or login encountered for sampled gallery and image",
+      "sample_page_url": "https://onepagelove.com/clips",
+      "sample_media_url": "https://assets.onepagelove.com/cdn-cgi/image/width=280,fit=scale-down,format=jpg,quality=85/wp-content/uploads/2026/11/opl-screenshot-clips-c2b7-1794319301736-mobile.jpg",
+      "media_verification": {
+        "name": "One Page Love",
+        "url": "https://assets.onepagelove.com/cdn-cgi/image/width=280,fit=scale-down,format=jpg,quality=85/wp-content/uploads/2026/11/opl-screenshot-clips-c2b7-1794319301736-mobile.jpg",
+        "status": 206,
+        "content_type": "image/jpeg",
+        "access_control_allow_origin": null,
+        "bytes_read": 64,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 280,
+          "height": 605,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Public HTML exposes src/srcset for cropped sections and mobile; video source has MP4. MCP is officially rate-limited. General API remains waitlist.",
+      "evidence_urls": [
+        "https://onepagelove.com/mcp",
+        "https://onepagelove.com/clips"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "high",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Recent.design",
+      "url": "https://recent.design/",
+      "browse_url": "https://recent.design/",
+      "coverage": "Design showcase including interface, web, branding, motion, illustration, posters and print",
+      "navigation": "Public category buttons (Web/Interface/Branding/Motion/Illustration/Posters/Print), plus Websites/App Screenshots/App Icons navigation",
+      "access": "No paywall or login encountered for sampled gallery and image",
+      "sample_page_url": "https://recent.design/",
+      "sample_media_url": "https://cdn.recent.design/items/s153en0/0/image/67593a5c1494af2dd220/2048.webp",
+      "media_verification": {
+        "name": "Recent.design",
+        "url": "https://cdn.recent.design/items/s153en0/0/image/67593a5c1494af2dd220/2048.webp",
+        "status": 206,
+        "content_type": "image/webp",
+        "access_control_allow_origin": null,
+        "bytes_read": 64,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 2048,
+          "height": 2899,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Godly currently redirects here; count only once. Public HTML 200 and CDN poster/image URLs. Infinite feed and interactive category buttons may need browser; some video src values are lazy.",
+      "evidence_urls": [
+        "https://recent.design/"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "medium",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Lapa Ninja",
+      "url": "https://www.lapa.ninja/",
+      "browse_url": "https://www.lapa.ninja/elements/page-transition/",
+      "coverage": "Landing pages, sections, motion recordings",
+      "navigation": "Extensive category/colour/platform/year and element taxonomy",
+      "access": "Root verified live Firefox homepage and screenshot without authentication",
+      "sample_page_url": "https://www.lapa.ninja/post/postgeneric-2/",
+      "sample_media_url": "https://cdn.lapa.ninja/assets/images/1x/postgeneric-thumb.png",
+      "media_verification": {
+        "name": "Lapa Ninja",
+        "url": "https://cdn.lapa.ninja/assets/images/1x/postgeneric-thumb.png",
+        "error": "HTTP Error 403: Forbidden",
+        "browser_result": "Root live Firefox: image loaded, naturalWidth756 naturalHeight1000",
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 756,
+          "height": 1000,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Root verified sample screenshot loaded756x1000 in Firefox. Raw HTML and CDN request returned403, so use browser for retrieval; do not depend on plain HTTP scraping.",
+      "evidence_urls": [
+        "https://www.lapa.ninja/",
+        "https://www.lapa.ninja/post/postgeneric-2/",
+        "https://www.lapa.ninja/elements/page-transition/"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "browser_needed",
+      "computer_use_assessment": "Catalogue and representative image verified in live Firefox. Client rendering or raw-request restrictions are not a rejection reason for this workflow.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Minimal Gallery",
+      "url": "https://minimal.gallery/",
+      "browse_url": "https://minimal.gallery/tag/animation/",
+      "coverage": "Curated web design, desktop and mobile screenshots",
+      "navigation": "Search websites field plus many tags and platform filters",
+      "access": "No paywall or login encountered for sampled gallery and image",
+      "sample_page_url": "https://minimal.gallery/petrillo-studio/",
+      "sample_media_url": "https://minimal.gallery/wp-content/uploads/2026/10/petrillo.studio-1440x800.jpg",
+      "media_verification": {
+        "name": "Minimal Gallery",
+        "url": "https://minimal.gallery/wp-content/uploads/2026/10/petrillo.studio-1440x800.jpg",
+        "status": 206,
+        "content_type": "image/jpeg",
+        "access_control_allow_origin": null,
+        "bytes_read": 64,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 1440,
+          "height": 800,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Public detail HTML 200 includes 1440px desktop screenshot and mobile screenshot. Templates are a separate paid/mixed section.",
+      "evidence_urls": [
+        "https://minimal.gallery/",
+        "https://minimal.gallery/petrillo-studio/"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "high",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Httpster",
+      "url": "https://httpster.net/",
+      "browse_url": "https://httpster.net/type/application-or-software/",
+      "coverage": "Curated websites, typography, layout, interactive/motion sites",
+      "navigation": "Styles and Types taxonomy URLs; ordinary pagination; no keyword search observed",
+      "access": "No paywall or login encountered for sampled gallery and image",
+      "sample_page_url": "https://httpster.net/website/makingsoftware/",
+      "sample_media_url": "https://httpster.net/assets/media/1u/makingsoftware.com-01-1UXC0.webp",
+      "media_verification": {
+        "name": "Httpster",
+        "url": "https://httpster.net/assets/media/1u/makingsoftware.com-01-1UXC0.webp",
+        "status": 206,
+        "content_type": "image/webp",
+        "access_control_allow_origin": null,
+        "bytes_read": 64,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 1800,
+          "height": 1125,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Raw public HTML 200 with image src/srcset. Very easy extraction, but category-level browsing is less precise for chat UI.",
+      "evidence_urls": [
+        "https://httpster.net/",
+        "https://httpster.net/website/makingsoftware/"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "high",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Curated.design",
+      "url": "https://curated.design/",
+      "browse_url": "https://curated.design/",
+      "coverage": "Curated live websites, landing pages, portfolios, SaaS and product sites",
+      "navigation": "Public category buttons and website collection. Advanced multi-filters, section library and MCP require Pro.",
+      "access": "Official pricing FAQ states browsing the website collection is free; website detail and screenshot verified without authentication.",
+      "sample_page_url": "https://curated.design/sites/s/202558/",
+      "sample_media_url": "https://craftwork-files.b-cdn.net/bunny-s3-v2/previews/78233924-fd9e-4381-8ff0-d4a875a14c5f/vs-goods.store_-4.png?width=800",
+      "media_verification": {
+        "status": 206,
+        "content_type": "image/png",
+        "browser_loaded": true,
+        "width": 800,
+        "height": 450,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 800,
+          "height": 450,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Parse img/srcset and public /sites/s/ entry links. Do not route a free workflow through paid /api/mcp. Other items can use expiring signed image URLs: resolve them from the page when needed.",
+      "evidence_urls": [
+        "https://curated.design/",
+        "https://curated.design/pricing/",
+        "https://curated.design/mcp/",
+        "https://curated.design/sites/s/202558/"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "high for public gallery HTML; paid for MCP",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Dark.design",
+      "url": "https://www.dark.design/",
+      "browse_url": "https://www.dark.design/",
+      "coverage": "Dark-themed live websites, software, AI products, portfolios and agencies",
+      "navigation": "Public All/Agency/AI/Culture/Education/Hardware/Personal/Software/Web3 category buttons and New/Popular sorting. Keyword search was not established.",
+      "access": "Public gallery, detail and screenshot returned successfully without authentication or payment.",
+      "sample_page_url": "https://www.dark.design/site/basement-1786786858853",
+      "sample_media_url": "https://sidhvpjhuucqcehkevrl.supabase.co/storage/v1/render/image/public/screenshots/auto-1786786805983.webp?width=1080&quality=60&height=675&resize=cover",
+      "media_verification": {
+        "status": 206,
+        "content_type": "image/jpeg",
+        "browser_loaded": true,
+        "width": 1080,
+        "height": 675,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 1080,
+          "height": 675,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Public HTML includes screenshot src/srcset and detail anchors. Screenshot service negotiates format; the .webp sample returned image/jpeg. Narrow style coverage, not precise functional-pattern search.",
+      "evidence_urls": [
+        "https://www.dark.design/",
+        "https://www.dark.design/site/basement-1786786858853"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "high for extraction; browser for category controls",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "SaaS Landing Page",
+      "url": "https://saaslandingpage.com/",
+      "browse_url": "https://saaslandingpage.com/pricing/",
+      "coverage": "Full SaaS marketing page screenshots and page-type catalogues",
+      "navigation": "Search product; pricing/about/features/testimonials/FAQ categories; tag/stack/font links",
+      "access": "No paywall or login encountered for sampled gallery and image",
+      "sample_page_url": "https://saaslandingpage.com/restless/",
+      "sample_media_url": "https://saaslandingpage.com/wp-content/uploads/2026/11/restless-830x3972.png",
+      "media_verification": {
+        "name": "SaaS Landing Page",
+        "url": "https://saaslandingpage.com/wp-content/uploads/2026/11/restless-830x3972.png",
+        "status": 206,
+        "content_type": "image/png",
+        "access_control_allow_origin": null,
+        "bytes_read": 64,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 830,
+          "height": 3972,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Public HTML 200 with tall full-page image and 2x original in srcset. Paid template marketplace is separate from free inspiration gallery.",
+      "evidence_urls": [
+        "https://saaslandingpage.com/",
+        "https://saaslandingpage.com/restless/"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "high",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Landings.dev",
+      "url": "https://landings.dev/",
+      "browse_url": "https://landings.dev/stack/react",
+      "coverage": "Landing pages with full-size website screenshots",
+      "navigation": "Stack and colour categories, paginated grid; no keyword search observed",
+      "access": "No paywall or login encountered for sampled gallery and image",
+      "sample_page_url": "https://landings.dev/post/crontap",
+      "sample_media_url": "https://landingsdev.s3.us-west-1.amazonaws.com/post-images/42f2264d8abe4146ba2b69a52a585875.jpeg",
+      "media_verification": {
+        "name": "Landings.dev",
+        "url": "https://landingsdev.s3.us-west-1.amazonaws.com/post-images/42f2264d8abe4146ba2b69a52a585875.jpeg",
+        "status": 206,
+        "content_type": "image/jpeg",
+        "access_control_allow_origin": null,
+        "bytes_read": 64,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 1400,
+          "height": 14088,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Raw HTML 200. Web-reader text misses visual cards, but img elements and entry anchors are present in HTML; public S3 full screenshot on detail.",
+      "evidence_urls": [
+        "https://landings.dev/",
+        "https://landings.dev/post/crontap"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "high",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Footer.design",
+      "url": "https://www.footer.design/",
+      "browse_url": "https://www.footer.design/styles/animated",
+      "coverage": "Website footer screenshots, desktop/mobile, animated-footer references",
+      "navigation": "Style filters such as typographic/grid/animated/bright/dark; detail pages include type taxonomy",
+      "access": "No paywall or login encountered for sampled gallery and image",
+      "sample_page_url": "https://www.footer.design/sites/lantern",
+      "sample_media_url": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6af1e43b3173ea872ff7b239_lantern-desktop.avif",
+      "media_verification": {
+        "name": "Footer.design",
+        "url": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6af1e43b3173ea872ff7b239_lantern-desktop.avif",
+        "status": 206,
+        "content_type": "image/avif",
+        "access_control_allow_origin": "*",
+        "bytes_read": 64,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 2106,
+          "height": 1372,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Public HTML 200 with desktop/mobile AVIF screenshots; narrow component inspiration gallery, not code component library, so weight 1.",
+      "evidence_urls": [
+        "https://www.footer.design/sites/lantern"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "high",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Awwwards",
+      "url": "https://www.awwwards.com/",
+      "browse_url": "https://www.awwwards.com/websites/animation/",
+      "coverage": "Awarded websites, interaction, animation, collections",
+      "navigation": "Search by Inspiration; category, technology and award listings",
+      "access": "No paywall or login encountered for sampled gallery and image",
+      "sample_page_url": "https://www.awwwards.com/",
+      "sample_media_url": "https://assets.awwwards.com/awards/media/cache/thumb_440_330/submissions/2026/09/6ab46da86e036198149047.png",
+      "media_verification": {
+        "name": "Awwwards",
+        "url": "https://assets.awwwards.com/awards/media/cache/thumb_440_330/submissions/2026/09/6ab46da86e036198149047.png",
+        "status": 206,
+        "content_type": "image/png",
+        "access_control_allow_origin": "*",
+        "bytes_read": 64,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 440,
+          "height": 330,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Homepage raw HTML 200 exposes srcset and lazy data-src. Web-reader detail fetch timed out in this audit; do not mistake paid courses/market products for gated gallery. The tested image is Cyera AI Guardian, extracted from the public homepage; the sample page records that extraction context.",
+      "evidence_urls": [
+        "https://www.awwwards.com/"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "medium",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "CSS Design Awards",
+      "url": "https://www.cssdesignawards.com/",
+      "browse_url": "https://www.cssdesignawards.com/wotd-award-nominees",
+      "coverage": "Awarded websites, UI/UX and animated website designs",
+      "navigation": "Search field; winners/nominees archives; category and tag links on detail pages",
+      "access": "No paywall or login encountered for sampled gallery and image",
+      "sample_page_url": "https://www.cssdesignawards.com/sites/yaas-energy/50353/",
+      "sample_media_url": "https://www.cssdesignawards.com/cdasites/2026/202610/20261008011713.jpg",
+      "media_verification": {
+        "name": "CSS Design Awards",
+        "url": "https://www.cssdesignawards.com/cdasites/2026/202610/20261008011713.jpg",
+        "status": 206,
+        "content_type": "image/jpeg",
+        "access_control_allow_origin": null,
+        "bytes_read": 64,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 1068,
+          "height": 646,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Raw public homepage and detail content expose screenshots; no browse login encountered. Strong for whole websites, weaker for tiny app components.",
+      "evidence_urls": [
+        "https://www.cssdesignawards.com/sites/yaas-energy/50353/"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "high",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Hoverstat.es",
+      "url": "https://www.hoverstat.es/",
+      "browse_url": "https://www.hoverstat.es/archive/",
+      "coverage": "experimental web UI, hover effects, transitions, navigation, motion",
+      "navigation": "Public chronological archive and descriptive case pages linked to original sites. No keyword search was verified.",
+      "access": "Archive and full sample feature returned 200 without login.",
+      "sample_page_url": "https://www.hoverstat.es/features/soft-labor/",
+      "sample_media_url": "https://i.vimeocdn.com/video/2181513321-f9443dda9ecf953f49d4f011efe65e2541447abe5548d2c311c515d9912150bf-d_640x360?&r=pad&region=us",
+      "media_verification": {
+        "name": "Hoverstat.es",
+        "url": "https://i.vimeocdn.com/video/2181513321-f9443dda9ecf953f49d4f011efe65e2541447abe5548d2c311c515d9912150bf-d_640x360?&r=pad&region=us",
+        "http": 206,
+        "content_type": "image/jpeg",
+        "bytes_sampled": 512,
+        "magic_hex": "ffd8ffe000104a4649460001",
+        "access_control_allow_origin": "*",
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 640,
+          "height": 360,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Motion playback needs client/browser rendering; raw HTML sample only exposed Vimeo poster through og:image. Verified downloadable still, not a reusable video URL.",
+      "evidence_urls": [
+        "https://www.hoverstat.es/",
+        "https://www.hoverstat.es/archive/",
+        "https://www.hoverstat.es/features/soft-labor/"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "B",
+      "computer_use_assessment": "Browser rendering is the appropriate path for inspecting interactions. Representative poster loaded; direct playable video export remains unverified.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Motionographer",
+      "url": "https://motionographer.com/",
+      "browse_url": "https://motionographer.com/?s=interface",
+      "coverage": "motion design, animation, title sequences, branding, 3D",
+      "navigation": "WordPress keyword search, tags, editorial archive and submitted-project features.",
+      "access": "Full sample project returned 200 without login.",
+      "sample_page_url": "https://motionographer.com/news/tendril-alo-handbag-films-leather-light-movement/",
+      "sample_media_url": "https://motionographer.com/wp-content/uploads/2026/11/tendril-alo-handbag-tote.png",
+      "media_verification": {
+        "name": "Motionographer direct",
+        "url": "https://motionographer.com/wp-content/uploads/2026/11/tendril-alo-handbag-tote.png",
+        "http": 200,
+        "content_type": "image/png",
+        "bytes_sampled": 512,
+        "magic_hex": "89504e470d0a1a0a0000000d",
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 4096,
+          "height": 4096,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "More editorial than compact catalogue. Some Photon/i0.wp.com image variants returned 400; original motionographer.com and pcdn.co image addresses worked. Many videos are external embeds.",
+      "evidence_urls": [
+        "https://motionographer.com/",
+        "https://motionographer.com/?s=interface",
+        "https://motionographer.com/news/tendril-alo-handbag-films-leather-light-movement/"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "B",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "The Brand Identity",
+      "url": "https://the-brandidentity.com/",
+      "browse_url": "https://the-brandidentity.com/search?filter=tag_application:Identity",
+      "coverage": "logos, branding, print, web, motion",
+      "navigation": "Search with rich tags for application, typography, style, color, studio and location.",
+      "access": "Full project article and artwork markup returned 200 without login. Store templates are paid separately.",
+      "sample_page_url": "https://the-brandidentity.com/project/how-studio-bright-green-rebranded-heritage-architecture-to-levrant",
+      "sample_media_url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/Levrant-Studio-Bright-Green-01.jpg",
+      "media_verification": {
+        "name": "The Brand Identity",
+        "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/Levrant-Studio-Bright-Green-01.jpg",
+        "http": 206,
+        "content_type": "image/jpeg",
+        "bytes_sampled": 512,
+        "magic_hex": "ffd8ffe000104a4649460001",
+        "access_control_allow_origin": null,
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 2000,
+          "height": 1332,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Editorial cases rather than UI-pattern screenshots. Select project media instead of store products; images in picture/srcset and motion in data-src.",
+      "evidence_urls": [
+        "https://the-brandidentity.com/",
+        "https://the-brandidentity.com/search?filter=tag_application:Identity",
+        "https://the-brandidentity.com/project/how-studio-bright-green-rebranded-heritage-architecture-to-levrant"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "A",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Fonts In Use",
+      "url": "https://fontsinuse.com/",
+      "browse_url": "https://fontsinuse.com/in/2/formats/12/posters-flyers",
+      "coverage": "print, typography, branding, web, software/apps",
+      "navigation": "Keyword and advanced search; format, topic and typeface filters, pagination, staff picks and RSS.",
+      "access": "Catalogue and full sample project returned 200 without login.",
+      "sample_page_url": "https://fontsinuse.com/uses/81316/open-cultures",
+      "sample_media_url": "https://assets.fontsinuse.com/static/use-media-items/310/309687/upto-700xauto/6aec8144/241029_open-cultures_magazine_V1.jpeg",
+      "media_verification": {
+        "name": "Fonts In Use",
+        "url": "https://assets.fontsinuse.com/static/use-media-items/310/309687/upto-700xauto/6aec8144/241029_open-cultures_magazine_V1.jpeg",
+        "http": 206,
+        "content_type": "image/jpeg",
+        "bytes_sampled": 512,
+        "magic_hex": "ffd8ffe000104a4649460001",
+        "access_control_allow_origin": "*",
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 699,
+          "height": 932,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Best for typography/print rather than finding a particular functional UI pattern. Images use picture/srcset; choose project artwork rather than font specimen thumbnails.",
+      "evidence_urls": [
+        "https://fontsinuse.com/",
+        "https://fontsinuse.com/in/2/formats/12/posters-flyers",
+        "https://fontsinuse.com/uses/81316/open-cultures"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "A",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Abduzeedo",
+      "url": "https://abduzeedo.com/",
+      "browse_url": "https://abduzeedo.com/tags/ux",
+      "coverage": "UI/UX, web, motion, logos, branding, print",
+      "navigation": "Keyword search and collections for UI/UX, web, motion, editorial design, packaging and typography.",
+      "access": "Full sample project and image endpoint returned 200 without login.",
+      "sample_page_url": "https://abduzeedo.com/soft-labor-tactile-svg-web-design-other-means",
+      "sample_media_url": "https://abduzeedo.com/api/img?url=https%3A%2F%2Fcms.abduzeedo.com%2Fsites%2Fdefault%2Ffiles%2Foriginals%2Fgallery_soft-labor-hover-states_0.jpg",
+      "media_verification": {
+        "name": "Abduzeedo",
+        "url": "https://abduzeedo.com/api/img?url=https%3A%2F%2Fcms.abduzeedo.com%2Fsites%2Fdefault%2Ffiles%2Foriginals%2Fgallery_soft-labor-hover-states_0.jpg",
+        "http": 200,
+        "content_type": "image/jpeg",
+        "bytes_sampled": 512,
+        "magic_hex": "ffd8ffe000104a4649460001",
+        "access_control_allow_origin": "*",
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 1400,
+          "height": 933,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Mix of project showcases and articles; filter by collection. Public media available in img src and og:image; more-results loading may require JavaScript.",
+      "evidence_urls": [
+        "https://abduzeedo.com/",
+        "https://abduzeedo.com/tags/ux",
+        "https://abduzeedo.com/soft-labor-tactile-svg-web-design-other-means"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "A",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "It's Nice That",
+      "url": "https://www.itsnicethat.com/",
+      "browse_url": "https://www.itsnicethat.com/graphic-design",
+      "coverage": "graphic design, logos, branding, print, animation, digital",
+      "navigation": "Discipline and topic archives, pagination, regular search, project galleries. Graphic Design archive includes thousands of features.",
+      "access": "Category archive and full sample gallery returned 200 without login; Extra Search is a separate account feature.",
+      "sample_page_url": "https://www.itsnicethat.com/articles/polar-pac-graphic-design-project-041126",
+      "sample_media_url": "https://m.itsnicethat.com/original_images/pac-polar-graphic-design-project-itsnicethat-12.png?class=w1080",
+      "media_verification": {
+        "name": "It's Nice That",
+        "url": "https://m.itsnicethat.com/original_images/pac-polar-graphic-design-project-itsnicethat-12.png?class=w1080",
+        "http": 206,
+        "content_type": "image/webp",
+        "bytes_sampled": 512,
+        "magic_hex": "52494646b021010057454250",
+        "access_control_allow_origin": "*",
+        "browser_embed_check": {
+          "loaded": true,
+          "width": 1080,
+          "height": 1350,
+          "context": "Image() in unrelated about:blank Firefox page"
+        }
+      },
+      "limitations": "Editorial showcase rather than UI library; use public discipline/tag routes. Media extensions can differ from response MIME, e.g. a .png URL returned WebP.",
+      "evidence_urls": [
+        "https://www.itsnicethat.com/",
+        "https://www.itsnicethat.com/graphic-design",
+        "https://www.itsnicethat.com/articles/polar-pac-graphic-design-project-041126"
+      ],
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "raw_http_and_extraction_assessment": "A",
+      "computer_use_assessment": "Eligible for a computer-use workflow: public catalogue verified and representative image loaded in browser. Full computer-use search/retrieval flow was not exercised.",
+      "batch": 1,
+      "sample_media_type": "image"
+    },
+    {
+      "name": "Call to Inspiration",
+      "url": "https://calltoinspiration.com/",
+      "browse_url": "https://calltoinspiration.com/chat",
+      "sample_page_url": "https://calltoinspiration.com/chat",
+      "sample_media_url": "https://calltoinspiration.com/api/public/media/59f770c9-1709-4771-b092-0c767b65136f/d3aa9b61-1d80-4c91-ab45-27d8b2d8ca5c.png?thumb=1&v=20260921-1",
+      "sample_media_type": "image",
+      "coverage": "UI pattern screenshots: chat, forms, navigation, dashboards, tooltips and small components",
+      "navigation": "Public grid of named pattern categories; Chat category contains labelled image examples. No arbitrary keyword search route established.",
+      "access": "Public homepage and Chat gallery rendered in Firefox without account/payment; actual screenshot loaded 600×809.",
+      "limitations": "Retrieve the artwork images inside a category, rather than the category illustrations or sponsor ads. Some previews are thumbnails. A UI screenshot gallery, not a reusable code-component library.",
+      "weight": 1,
+      "evidence_urls": [
+        "https://calltoinspiration.com/",
+        "https://calltoinspiration.com/chat"
+      ],
+      "media_verification": {
+        "browser_loaded": true,
+        "width": 600,
+        "height": 809,
+        "context": "Live Firefox source category",
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 600,
+          "height": 809,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "sample_title": "Chat interface inspiration 1",
+      "checked_date": "2026-11-11",
+      "batch": 2
+    },
+    {
+      "name": "Design Spells",
+      "url": "https://designspells.com/",
+      "browse_url": "https://designspells.com/",
+      "sample_page_url": "https://designspells.com/spells/day-highlight-morphs-into-the-search-bar-in-one-year",
+      "sample_media_url": "https://cdn.designspells.com/videos/one_year.mp4",
+      "sample_media_type": "video",
+      "coverage": "Recorded micro-interactions, transitions, mobile UI details, easter eggs and motion in real products",
+      "navigation": "Public tag buttons for Mobile/Desktop/Interaction/Animation/Transition and named app archives; individual spell pages and RSS.",
+      "access": "Homepage and full spell page public in web reader and live Firefox without account/payment. Actual video loaded 1920×1080.",
+      "limitations": "Plain request hit429, while Firefox worked. The tested artwork is MP4 with no poster set; use video preview or a permitted browser capture if an image-only app needs a still. App icons and sponsor images are not the design reference.",
+      "weight": 1,
+      "evidence_urls": [
+        "https://designspells.com/",
+        "https://designspells.com/spells/day-highlight-morphs-into-the-search-bar-in-one-year"
+      ],
+      "media_verification": {
+        "browser_loaded": true,
+        "width": 1920,
+        "height": 1080,
+        "context": "Live Firefox video currentSrc",
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1920,
+          "height": 1080,
+          "kind": "video",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "sample_title": "Day highlight morphs into the search bar in One Year",
+      "checked_date": "2026-11-11",
+      "batch": 2
+    },
+    {
+      "name": "movin.design",
+      "url": "https://movin.design/animations/",
+      "browse_url": "https://movin.design/tag/transition/",
+      "sample_page_url": "https://movin.design/video/messaging-app-intro-to-home/",
+      "sample_media_url": "https://cdn.movin.design/media/mv-04601.webp",
+      "coverage": "Interface motion, transitions, micro-interactions and product prototypes",
+      "navigation": "Search plus fixed tags such as microinteraction, transition, onboarding, inputs and menus; newest-first gallery and detailed clips.",
+      "access": "Full animation gallery and matched chat-motion poster/MP4 returned publicly without payment or login.",
+      "limitations": "Separate components/code section has paid unlocks; this count covers the curated animation gallery only. Videos are lazy-loaded through data-src.",
+      "evidence_urls": [
+        "https://movin.design/animations/",
+        "https://movin.design/tag/transition/",
+        "https://movin.design/video/messaging-app-intro-to-home/"
+      ],
+      "weight": 1,
+      "media_verification": {
+        "name": "movin.design",
+        "url": "https://cdn.movin.design/media/mv-04601.webp",
+        "status": 206,
+        "content_type": "image/webp",
+        "bytes_sampled": 512,
+        "signature_hex": "524946463c25000057454250",
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 720,
+          "height": 720,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "checked_date": "2026-11-11",
+      "sample_video_url": "https://cdn.movin.design/media/mv-04601.mp4",
+      "additional_evidence_urls": [
+        "https://movin.design/about/",
+        "https://movin.design/pricing/"
+      ],
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Made in Webflow",
+      "url": "https://webflow.com/made-in-webflow",
+      "browse_url": "https://webflow.com/made-in-webflow/animation/popular",
+      "sample_page_url": "https://webflow.com/made-in-webflow/website/streamtime-ad25b3",
+      "sample_media_url": "https://screenshots.webflow.com/sites/6807989b8d233f8b34bccb3e/20250622162022_dcbc3a41b941ef7c6e146c8f9d70b4e1.png",
+      "coverage": "Websites, product sites, interaction demos and animation",
+      "navigation": "Keyword search; animation, interactions, portfolio, app and other categories; cloneable-only toggle.",
+      "access": "Public gallery, details, screenshot and live-site preview without login or payment.",
+      "limitations": "Cloning/editing may need an account; paid template marketplace is separate. Count the designer website showcase, not code component collections.",
+      "evidence_urls": [
+        "https://webflow.com/made-in-webflow",
+        "https://webflow.com/made-in-webflow/animation/popular",
+        "https://webflow.com/made-in-webflow/website/streamtime-ad25b3"
+      ],
+      "weight": 1,
+      "media_verification": {
+        "name": "Made in Webflow",
+        "url": "https://screenshots.webflow.com/sites/6807989b8d233f8b34bccb3e/20250622162022_dcbc3a41b941ef7c6e146c8f9d70b4e1.png",
+        "status": 206,
+        "content_type": "image/png",
+        "bytes_sampled": 512,
+        "signature_hex": "89504e470d0a1a0a0000000d",
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 540,
+          "height": 360,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "checked_date": "2026-11-11",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Readymag Examples",
+      "url": "https://readymag.com/examples",
+      "browse_url": "https://readymag.com/examples/usecases",
+      "sample_page_url": "https://readymag.com/6500065",
+      "sample_media_url": "https://i-p.rmcdn.net/6994f630b257e4912f1113bd/6500065/Screenshot-9a025a57-4971-4d3b-a2aa-e92c726785f8_readyscr_608.jpg?w=320&e=webp",
+      "coverage": "Designed websites, portfolios, landing pages, editorials and studios",
+      "navigation": "Public category buttons for portfolios, landing pages, editorials, company websites and studios.",
+      "access": "Root verified live Firefox gallery and Beatriz Machado screenshot without account; image also returned 206 anonymously.",
+      "limitations": "Gallery is client-rendered, so plain HTML mostly exposes a shell. Sample is 304 × 200; browser/source page may offer larger previews.",
+      "evidence_urls": [
+        "https://readymag.com/examples",
+        "https://readymag.com/examples/usecases",
+        "https://readymag.com/6500065"
+      ],
+      "weight": 1,
+      "media_verification": {
+        "name": "Readymag Examples",
+        "url": "https://i-p.rmcdn.net/6994f630b257e4912f1113bd/6500065/Screenshot-9a025a57-4971-4d3b-a2aa-e92c726785f8_readyscr_608.jpg?w=320&e=webp",
+        "status": 206,
+        "content_type": "image/webp",
+        "bytes_sampled": 512,
+        "signature_hex": "524946462046000057454250",
+        "browser_check": {
+          "loaded": true,
+          "width": 304,
+          "height": 200,
+          "context": "Root live Firefox catalogue check"
+        },
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 320,
+          "height": 210,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "checked_date": "2026-11-11",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Kisto",
+      "url": "https://kisto.app/",
+      "browse_url": "https://kisto.app/inspiration/motion-design",
+      "sample_page_url": "https://kisto.app/inspiration/motion-design",
+      "sample_media_url": "https://cdn.kisto.app/thumbs/d9d00aad-aa67-4c86-b4d0-41a9c924ea04.jpg",
+      "coverage": "Curated motion graphics, animation, kinetic typography, brand films and studio work",
+      "navigation": "Search, discipline/tag routes, creator profiles and descriptive /i/ entry pages.",
+      "access": "Public gallery and sample entry HTML returned 200; artwork thumbnail returned 206. Join prompt has Maybe later.",
+      "limitations": "Save/collection personalisation requires account. Many animations are external YouTube/Vimeo embeds; sample verifies a still rather than direct video export.",
+      "evidence_urls": [
+        "https://kisto.app/",
+        "https://kisto.app/inspiration/motion-design"
+      ],
+      "weight": 1,
+      "media_verification": {
+        "name": "Kisto",
+        "url": "https://cdn.kisto.app/thumbs/d9d00aad-aa67-4c86-b4d0-41a9c924ea04.jpg",
+        "status": 206,
+        "content_type": "image/jpeg",
+        "bytes_sampled": 512,
+        "signature_hex": "ffd8ffe000104a4649460001",
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1024,
+          "height": 480,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "checked_date": "2026-11-11",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Showreel.design",
+      "url": "https://showreel.design/",
+      "browse_url": "https://showreel.design/category/uiux-motion/",
+      "sample_page_url": "https://showreel.design/videos/abraham-mast-demo-reel-2026-v2-1080p/",
+      "sample_media_url": "https://video.showreel.design/Posters/poster_videos_abraham-mast-demo-reel-2026-v2-1080p.jpg",
+      "coverage": "Motion reels, UI/UX motion, branding, logo animation and 3D",
+      "navigation": "Category, industry and style routes; dedicated reel pages; public archive currently advertises 261 reels.",
+      "access": "Public archive/detail and matched poster returned without account/payment; detail exposes direct MP4.",
+      "limitations": "Some media lazy-loads through data-src; sponsorship is separate from the curated works. Video ownership remains with creators.",
+      "evidence_urls": [
+        "https://showreel.design/",
+        "https://showreel.design/category/uiux-motion/",
+        "https://showreel.design/videos/abraham-mast-demo-reel-2026-v2-1080p/"
+      ],
+      "weight": 1,
+      "media_verification": {
+        "name": "Showreel.design",
+        "url": "https://video.showreel.design/Posters/poster_videos_abraham-mast-demo-reel-2026-v2-1080p.jpg",
+        "status": 206,
+        "content_type": "image/jpeg",
+        "bytes_sampled": 512,
+        "signature_hex": "ffd8fffe00104c6176633632",
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 854,
+          "height": 480,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "checked_date": "2026-11-11",
+      "sample_video_url": "https://video.showreel.design/videos/abraham-mast-demo-reel-2026-v2-1080p.mp4",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Art of the Title",
+      "url": "https://www.artofthetitle.com/",
+      "browse_url": "https://www.artofthetitle.com/titles/",
+      "sample_page_url": "https://www.artofthetitle.com/title/babystar/",
+      "sample_media_url": "https://www.artofthetitle.com/assets/resized/sm/upload/3y/qy/mk/rq/b_c-0-1080-0-0.png?k=c1930d2402",
+      "coverage": "Film/TV title design, typography, motion and animation",
+      "navigation": "Titles, designers and studios indices plus feature archive; descriptive case-study pages.",
+      "access": "Homepage, full Babystar case and title artwork accessible through anonymous HTTP.",
+      "limitations": "Web reader returned 403 while normal anonymous HTTP worked; a computer-use browser is appropriate. Videos use custom player elements; still artwork verified.",
+      "evidence_urls": [
+        "https://www.artofthetitle.com/",
+        "https://www.artofthetitle.com/titles/",
+        "https://www.artofthetitle.com/title/babystar/"
+      ],
+      "weight": 1,
+      "media_verification": {
+        "name": "Art of the Title",
+        "url": "https://www.artofthetitle.com/assets/resized/sm/upload/3y/qy/mk/rq/b_c-0-1080-0-0.png?k=c1930d2402",
+        "status": 206,
+        "content_type": "image/png",
+        "bytes_sampled": 512,
+        "signature_hex": "89504e470d0a1a0a0000000d",
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1080,
+          "height": 584,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "checked_date": "2026-11-11",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Mattrunks Gallery",
+      "url": "https://mattrunks.com/en/gallery",
+      "browse_url": "https://mattrunks.com/en/gallery?studios=17",
+      "sample_page_url": "https://mattrunks.com/en/videos/769",
+      "sample_media_url": "https://cdn.mattrunks.com/assets/video/769/2025-11-07-msedge-gjy98zfojjhqumx3dr0l-honeycreeper-1469-1822x1022.png",
+      "coverage": "Motion graphics, 2D/3D, logo animation, interfaces and typography",
+      "navigation": "Artist/studio filters, many tags including Interfaces, FUI, Logo, Typography and transitions; project details.",
+      "access": "Public gallery, Affinity Creative Freedom detail and real artwork preview returned without login/payment.",
+      "limitations": "Paid training courses are separate. Many gallery videos are external players; direct image verified, direct video export not exercised.",
+      "evidence_urls": [
+        "https://mattrunks.com/en/gallery",
+        "https://mattrunks.com/en/gallery?studios=17",
+        "https://mattrunks.com/en/videos/769"
+      ],
+      "weight": 1,
+      "media_verification": {
+        "name": "Mattrunks Gallery",
+        "url": "https://cdn.mattrunks.com/assets/video/769/2025-11-07-msedge-gjy98zfojjhqumx3dr0l-honeycreeper-1469-1822x1022.png",
+        "status": 206,
+        "content_type": "image/png",
+        "bytes_sampled": 512,
+        "signature_hex": "89504e470d0a1a0a0000000d",
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1822,
+          "height": 1022,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "checked_date": "2026-11-11",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "CSS Winner",
+      "url": "https://www.csswinner.com/",
+      "sample_page_url": "https://www.csswinner.com/",
+      "sample_media_url": "https://cdn.csswinner.com/images/winners/2026/nov/1769626392.jpg",
+      "sample_title": "ARCANA Tarot Worlds",
+      "page_status": 200,
+      "media_verification": {
+        "http": 206,
+        "content_type": "image/jpeg",
+        "bytes_sampled": 1024,
+        "magic_hex": "ffd8ffe11ad6457869660000",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1100,
+          "height": 770,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "browse_url": "https://www.csswinner.com/gallery",
+      "coverage": "Awarded websites, UI, portfolios and interactive sites",
+      "navigation": "Search Websites field, awards/nominees/stars archives and profiles.",
+      "access": "Website gallery and preview media returned anonymously without payment.",
+      "limitations": "Primarily whole websites; paid submissions do not imply paid browsing. Sample image ARCANA Tarot Worlds was extracted from homepage; stable per-entry URL not used.",
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; actual public catalogue and representative media verified. Full computer-use interaction was not exercised in this sub-audit.",
+      "evidence_urls": [
+        "https://www.csswinner.com/"
+      ],
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "CSS Nectar",
+      "url": "https://cssnectar.com/",
+      "sample_page_url": "https://cssnectar.com/css-gallery-inspiration/cybear-world/",
+      "sample_media_url": "https://cssnectar.com/wp-content/uploads/2026/11/cybearworld.png",
+      "sample_title": "",
+      "page_status": 200,
+      "media_verification": {
+        "http": 206,
+        "content_type": "image/png",
+        "bytes_sampled": 1024,
+        "magic_hex": "89504e470d0a1a0a0000000d",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1170,
+          "height": 600,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "browse_url": "https://cssnectar.com/css-gallery/nominees/categories/mobile-apps/",
+      "coverage": "Awarded websites, mobile-app marketing sites, interactive design",
+      "navigation": "Keyword search, winners/nominees and extensive category links including mobile apps.",
+      "access": "Public homepage, category navigation and artwork media without login/payment.",
+      "limitations": "Awards catalogue is better for web inspiration than authenticated mobile app interiors.",
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; actual public catalogue and representative media verified. Full computer-use interaction was not exercised in this sub-audit.",
+      "evidence_urls": [
+        "https://cssnectar.com/",
+        "https://cssnectar.com/css-gallery-inspiration/cybear-world/"
+      ],
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Best Website Gallery",
+      "url": "https://bestwebsite.gallery/",
+      "sample_page_url": "https://bestwebsite.gallery/sites/sotd/2026/10/29/money-in-check",
+      "sample_media_url": "https://static.bestwebsite.gallery/assets/gallery_bestwebsite/images/moneyincheck-org_2026-10-29_preview.png",
+      "sample_title": null,
+      "page_status": 200,
+      "media_verification": {
+        "http": 206,
+        "content_type": "image/png",
+        "bytes_sampled": 1024,
+        "magic_hex": "89504e470d0a1a0a0000000d",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1280,
+          "height": 800,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "browse_url": "https://bestwebsite.gallery/sites",
+      "coverage": "Curated websites, layout, typography and portfolios",
+      "navigation": "Keyword search, tag interface and dated detail pages.",
+      "access": "Public catalogue, real screenshot markup and preview media without login/payment.",
+      "limitations": "Reader reported tags could not be loaded; normal browser retry may be needed for tag filtering. General search and gallery remain visible.",
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; actual public catalogue and representative media verified. Full computer-use interaction was not exercised in this sub-audit.",
+      "evidence_urls": [
+        "https://bestwebsite.gallery/",
+        "https://bestwebsite.gallery/sites/sotd/2026/10/29/money-in-check"
+      ],
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Webdesign-inspiration.com",
+      "url": "https://www.webdesign-inspiration.com/",
+      "sample_page_url": "https://www.webdesign-inspiration.com/",
+      "sample_media_url": "https://www.webdesign-inspiration.com/media/screenshots/i2/65872/images/main-65872-600.avif",
+      "sample_title": "",
+      "page_status": 200,
+      "media_verification": {
+        "http": 206,
+        "content_type": "image/avif",
+        "bytes_sampled": 1024,
+        "magic_hex": "000000206674797061766966",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 600,
+          "height": 379,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "browse_url": "https://www.webdesign-inspiration.com/web-designs/type/mobile-app",
+      "coverage": "Website screenshots by type, industry, style and colour",
+      "navigation": "Filter tool; website-type, industry, style and colour taxonomy; numbered pagination.",
+      "access": "Public gallery and screenshot files returned without login/payment.",
+      "limitations": "Some gallery cards use client interaction rather than ordinary image anchors. Sample page records the homepage extraction context; not a specific named project.",
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; actual public catalogue and representative media verified. Full computer-use interaction was not exercised in this sub-audit.",
+      "evidence_urls": [
+        "https://www.webdesign-inspiration.com/"
+      ],
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Admire The Web",
+      "url": "https://admiretheweb.com/",
+      "sample_page_url": "https://admiretheweb.com/inspiration/david-mcgillivray/",
+      "sample_media_url": "https://assets.admiretheweb.com/wp-content/uploads/2026/10/atw-dmcg.jpg?w=1600&h=1200&fit=crop&fp-y=0&auto=format",
+      "sample_title": "David McGillivray website",
+      "page_status": 200,
+      "media_verification": {
+        "http": 206,
+        "content_type": "image/avif",
+        "bytes_sampled": 1024,
+        "magic_hex": "000000206674797061766966",
+        "access_control_allow_origin": "*",
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1600,
+          "height": 1200,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "browse_url": "https://admiretheweb.com/category/portfolio/",
+      "coverage": "Minimal, clean, responsive websites and portfolios",
+      "navigation": "Search by title, tag or category; category and colour filters.",
+      "access": "Public gallery and screenshot files without login/payment.",
+      "limitations": "Saving uses an account. The same image URL may negotiate AVIF even when its path ends in JPG.",
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; actual public catalogue and representative media verified. Full computer-use interaction was not exercised in this sub-audit.",
+      "evidence_urls": [
+        "https://admiretheweb.com/",
+        "https://admiretheweb.com/inspiration/david-mcgillivray/"
+      ],
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Ecomm.design",
+      "url": "https://ecomm.design/",
+      "sample_page_url": "https://ecomm.design/site/astropad/",
+      "sample_media_url": "https://ecomm.design/wp-content/uploads/2026/10/Astropad-thumb-368x484.jpg",
+      "sample_title": "eCommerce website: Astropad",
+      "page_status": 200,
+      "media_verification": {
+        "http": 206,
+        "content_type": "image/jpeg",
+        "bytes_sampled": 1024,
+        "magic_hex": "ffd8ffe000104a4649460001",
+        "access_control_allow_origin": "*",
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 368,
+          "height": 484,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "browse_url": "https://ecomm.design/platform/shopify-stores/",
+      "coverage": "Ecommerce storefronts and shopping interfaces",
+      "navigation": "Keyword search and ecommerce-platform categories, individual website detail pages.",
+      "access": "Public gallery and screenshot media without login/payment.",
+      "limitations": "Templates, services and tools are separate sections; use website showcase entries. Tested image is a card thumbnail; srcset also advertises larger images.",
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; actual public catalogue and representative media verified. Full computer-use interaction was not exercised in this sub-audit.",
+      "evidence_urls": [
+        "https://ecomm.design/",
+        "https://ecomm.design/site/astropad/"
+      ],
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Semplice Showcase",
+      "url": "https://www.semplice.com/showcase",
+      "sample_page_url": "https://www.semplice.com/showcase",
+      "sample_media_url": "https://www.semplice.com/wp-content/uploads/2025/12/C1-copy.jpg",
+      "sample_title": null,
+      "page_status": 200,
+      "media_verification": {
+        "http": 206,
+        "content_type": "image/jpeg",
+        "bytes_sampled": 1024,
+        "magic_hex": "ffd8ffe10bcd457869660000",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1940,
+          "height": 1160,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "browse_url": "https://www.semplice.com/showcase-archives",
+      "coverage": "Designer portfolios and creative studio websites",
+      "navigation": "Curated grid, load-more control, archives and separate gallery-grid view.",
+      "access": "Showcase and its actual desktop/mobile screenshot media public; no Semplice purchase needed to browse.",
+      "limitations": "No keyword search established. The website builder itself is paid. Sample screenshot shows deLana Fernandez portfolio; extraction page is the showcase.",
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; actual public catalogue and representative media verified. Full computer-use interaction was not exercised in this sub-audit.",
+      "evidence_urls": [
+        "https://www.semplice.com/showcase"
+      ],
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "SiteSee",
+      "url": "https://sitesee.co/",
+      "sample_page_url": "https://sitesee.co/entry/island-screen-time",
+      "sample_media_url": "https://djt888zcr9vad.cloudfront.net/island-screen-time-1790632312227.webp",
+      "sample_title": "Screenshot of Island",
+      "page_status": 200,
+      "media_verification": {
+        "http": 206,
+        "content_type": "image/webp",
+        "bytes_sampled": 1024,
+        "magic_hex": "524946461eb7000057454250",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1280,
+          "height": 800,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "browse_url": "https://sitesee.co/?tags=app",
+      "coverage": "Modern websites, app/product marketing and visual style",
+      "navigation": "App/product/agency and other category filters plus colour filters; load more sites.",
+      "access": "Public gallery, detail anchors and CDN screenshots without login/payment.",
+      "limitations": "Account controls exist for optional features. CDN originals are present inside Next image URL query parameters.",
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; actual public catalogue and representative media verified. Full computer-use interaction was not exercised in this sub-audit.",
+      "evidence_urls": [
+        "https://sitesee.co/",
+        "https://sitesee.co/entry/island-screen-time"
+      ],
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Siiimple",
+      "url": "https://siiimple.com/",
+      "sample_page_url": "https://siiimple.com/fuji-computer/",
+      "sample_media_url": "https://siiimple.com/wp-content/uploads/2026/08/fuji-computer-625x400.jpg.webp",
+      "sample_title": "Fuji Computer website design",
+      "page_status": 200,
+      "media_verification": {
+        "http": 206,
+        "content_type": "image/avif",
+        "bytes_sampled": 1024,
+        "magic_hex": "0000001c6674797061766966",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 625,
+          "height": 400,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "browse_url": "https://siiimple.com/category/portfolio/",
+      "coverage": "Minimalist website design, typography, desktop/mobile reviews",
+      "navigation": "Keyword search; industry, website-type, style and platform categories; numbered pagination.",
+      "access": "Public gallery and screenshot preview without login/payment.",
+      "limitations": "The tested .webp URL returned AVIF; detect actual format rather than trusting extension. Some featured websites are software documentation, but the source is a curated website gallery rather than a code-component library.",
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; actual public catalogue and representative media verified. Full computer-use interaction was not exercised in this sub-audit.",
+      "evidence_urls": [
+        "https://siiimple.com/",
+        "https://siiimple.com/fuji-computer/"
+      ],
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "A1 Gallery",
+      "url": "https://a1.gallery/",
+      "sample_page_url": "https://a1.gallery/",
+      "sample_media_url": "https://img.a1.gallery/websites/schematik/derived/thumb-v2-desktop-full-attJRS1V0qWOH8n18.webp",
+      "sample_title": "Schematik — screenshot of a techy, colourful hardware landing page in beige and light green",
+      "page_status": 200,
+      "media_verification": {
+        "http": 206,
+        "content_type": "image/webp",
+        "bytes_sampled": 1024,
+        "magic_hex": "524946465047010057454250",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 900,
+          "height": 1350,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "browse_url": "https://a1.gallery/type/landing",
+      "coverage": "Curated live websites, page/section screenshots, typography and OG images",
+      "navigation": "Public type/style categories and website feed; detail overlays and related page/section views.",
+      "access": "Public website feed and actual screenshot returned without login/payment. Homepage FAQ describes account saves and optional Pro features.",
+      "limitations": "Free accounts support saves/boards; Pro adds unlimited saves, queue priority and higher MCP limits. MCP access not tested. Sample website is Schematik; homepage extraction context is used.",
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; actual public catalogue and representative media verified. Full computer-use interaction was not exercised in this sub-audit.",
+      "evidence_urls": [
+        "https://a1.gallery/"
+      ],
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "DesignSorcery",
+      "url": "https://designsorcery.com/",
+      "sample_page_url": "https://designsorcery.com/sites/testmuai-com",
+      "sample_media_url": "https://designsorcery.com/captures/testmuai.com/screenshot_desktop_light_800w.webp",
+      "sample_title": "TestMu AI (formerly LambdaTest) | Agentic AI Testing Cloud — SaaS website design screenshot",
+      "page_status": 200,
+      "media_verification": {
+        "http": 206,
+        "content_type": "image/webp",
+        "bytes_sampled": 1024,
+        "magic_hex": "5249464648a3020057454250",
+        "access_control_allow_origin": "*",
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 800,
+          "height": 5077,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "browse_url": "https://designsorcery.com/gallery",
+      "coverage": "Real websites, scroll-video previews, design styles and frameworks",
+      "navigation": "Keyword search, gallery filters, framework and colour taxonomies, random site.",
+      "access": "Public gallery and actual screenshot file without login/payment.",
+      "limitations": "Advertises scroll-video previews; this audit verified a still image, not a reusable video file. Sample is TestMu AI website, not a component/code example.",
+      "weight": 1,
+      "checked_date": "2026-11-11",
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; actual public catalogue and representative media verified. Full computer-use interaction was not exercised in this sub-audit.",
+      "evidence_urls": [
+        "https://designsorcery.com/",
+        "https://designsorcery.com/sites/testmuai-com"
+      ],
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Mindsparkle Mag",
+      "url": "https://mindsparklemag.com/",
+      "browse_url": "https://mindsparklemag.com/",
+      "sample_page_url": "https://mindsparklemag.com/website/vsgoods-cool-mockups",
+      "sample_media_url": "https://mindsparklemag.com/storage/media/32683/conversions/vs-goods-cool-mockups-website-full-page-screenshot-vendredi-society-web-design-mindsparkle-mag-avif-screenshort-lg.avif",
+      "coverage": "Web design, branding, typography, print and motion",
+      "navigation": "Public featured feed, website/design collections, category and tag links; discovery via normal browser.",
+      "access": "Gallery, project summary, full-page AVIF screenshot and highlights accessed without login/payment. Plus/Pro sell additional insights and membership features.",
+      "limitations": "Paid behind-the-scenes insights are separate from the publicly verified artwork. Lazy images use data-src; avoid the low-quality placeholder src.",
+      "evidence_urls": [
+        "https://mindsparklemag.com/",
+        "https://mindsparklemag.com/website/vsgoods-cool-mockups"
+      ],
+      "weight": 1,
+      "status": "pass",
+      "checked_date": "2026-11-11",
+      "media_verification": {
+        "url": "https://mindsparklemag.com/storage/media/32683/conversions/vs-goods-cool-mockups-website-full-page-screenshot-vendredi-society-web-design-mindsparkle-mag-avif-screenshort-lg.avif",
+        "status": 206,
+        "content_type": "image/avif",
+        "sample_bytes": 512,
+        "signature_hex": "00000020667479706176696600000000",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1500,
+          "height": 8171,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; primary pages and actual public artwork verified. Full computer-use search flow not exercised by this sub-audit.",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Creative Boom",
+      "url": "https://www.creativeboom.com/",
+      "browse_url": "https://www.creativeboom.com/branding/",
+      "sample_page_url": "https://www.creativeboom.com/news/this-new-identity-for-a-womens-sports-community-swaps-cheerleading-for-real-talk/",
+      "sample_media_url": "https://media.creativeboom.com/98052d5c-7048-40c6-bbf8-cf1bab1ead0b/conversions/993960a1da74f054727c6beb7346d5613589b5e3-medium.webp",
+      "coverage": "Branding, graphic design, typography, packaging, illustration and motion",
+      "navigation": "Search and public discipline archives such as Branding, Graphic Design, Packaging, Typography and Film & Motion.",
+      "access": "Public homepage and full Woven project article returned 200 without login/payment, exposing many artwork images.",
+      "limitations": "Editorial showcase rather than compact UI-pattern catalogue. Use relevant discipline archives to avoid general news, product adverts and portrait photography.",
+      "evidence_urls": [
+        "https://www.creativeboom.com/",
+        "https://www.creativeboom.com/branding/",
+        "https://www.creativeboom.com/news/this-new-identity-for-a-womens-sports-community-swaps-cheerleading-for-real-talk/"
+      ],
+      "weight": 1,
+      "status": "pass",
+      "checked_date": "2026-11-11",
+      "media_verification": {
+        "url": "https://media.creativeboom.com/98052d5c-7048-40c6-bbf8-cf1bab1ead0b/conversions/993960a1da74f054727c6beb7346d5613589b5e3-medium.webp",
+        "status": 206,
+        "content_type": "image/webp",
+        "sample_bytes": 512,
+        "signature_hex": "52494646ac4c0f00574542505650384c",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1280,
+          "height": 804,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; primary pages and actual public artwork verified. Full computer-use search flow not exercised by this sub-audit.",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Identity Designed",
+      "url": "https://identitydesigned.com/",
+      "browse_url": "https://identitydesigned.com/index/",
+      "sample_page_url": "https://identitydesigned.com/henri-helene/",
+      "sample_media_url": "https://identitydesigned.com/wp-content/uploads/2026/11/henri-helene-identity-01-scaled.jpg",
+      "coverage": "Visual identities, logos, packaging and print",
+      "navigation": "365-project index with search by project/studio/city/typeface; Latest/A–Z/Studio/Place sorting and picture/list views.",
+      "access": "Public index and complete Henri & Hélène project returned 200 without login/payment.",
+      "limitations": "Excellent structured branding reference; limited functional app UI. Printed books are paid separately.",
+      "evidence_urls": [
+        "https://identitydesigned.com/",
+        "https://identitydesigned.com/index/",
+        "https://identitydesigned.com/henri-helene/"
+      ],
+      "weight": 1,
+      "status": "pass",
+      "checked_date": "2026-11-11",
+      "media_verification": {
+        "url": "https://identitydesigned.com/wp-content/uploads/2026/11/henri-helene-identity-01-scaled.jpg",
+        "status": 206,
+        "content_type": "image/jpeg",
+        "sample_bytes": 512,
+        "signature_hex": "ffd8ffe000104a464946000101010060",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1707,
+          "height": 2560,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; primary pages and actual public artwork verified. Full computer-use search flow not exercised by this sub-audit.",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Logo Design Love",
+      "url": "https://www.logodesignlove.com/",
+      "browse_url": "https://www.logodesignlove.com/logos",
+      "sample_page_url": "https://www.logodesignlove.com/lego-logo",
+      "sample_media_url": "https://www.logodesignlove.com/wp-content/uploads/2017/07/lego-signage-01.jpg",
+      "coverage": "Logos, symbols, identity histories and brand manuals",
+      "navigation": "Public Logos archive and search route, article galleries and related cases.",
+      "access": "Homepage and full LEGO logo case returned 200 without login/payment; original project image served anonymously.",
+      "limitations": "Mixes contemporary work with historical references. The sampled LEGO case includes vintage marks and signage; paid book is separate.",
+      "evidence_urls": [
+        "https://www.logodesignlove.com/",
+        "https://www.logodesignlove.com/logos",
+        "https://www.logodesignlove.com/lego-logo"
+      ],
+      "weight": 1,
+      "status": "pass",
+      "checked_date": "2026-11-11",
+      "media_verification": {
+        "url": "https://www.logodesignlove.com/wp-content/uploads/2017/07/lego-signage-01.jpg",
+        "status": 206,
+        "content_type": "image/jpeg",
+        "sample_bytes": 512,
+        "signature_hex": "ffd8ffe1001845786966000049492a00",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1200,
+          "height": 782,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; primary pages and actual public artwork verified. Full computer-use search flow not exercised by this sub-audit.",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Logobook",
+      "url": "https://logobook.com/",
+      "browse_url": "https://logobook.com/directory/",
+      "sample_page_url": "https://logobook.com/logo/obermaier-gruppe/",
+      "sample_media_url": "https://logobook.com/wp-content/uploads/2019/02/Obermaier_Gruppe_logo-1.svg",
+      "coverage": "Logo, symbol and trademark archive",
+      "navigation": "Keyword search plus shape, letters/numbers, objects, nature, business, country, designer and year classifications.",
+      "access": "Directory, Circle category and Obermaier Gruppe detail publicly readable; logo SVG returned 206 anonymously.",
+      "limitations": "Many historic monochrome marks. Menu illustrations are also SVGs: choose the actual project logo identified by its alt/title, not category icons.",
+      "evidence_urls": [
+        "https://logobook.com/",
+        "https://logobook.com/directory/",
+        "https://logobook.com/logo/obermaier-gruppe/"
+      ],
+      "weight": 1,
+      "status": "pass",
+      "checked_date": "2026-11-11",
+      "media_verification": {
+        "url": "https://logobook.com/wp-content/uploads/2019/02/Obermaier_Gruppe_logo-1.svg",
+        "status": 206,
+        "content_type": "image/svg+xml",
+        "sample_bytes": 512,
+        "signature_hex": "3c3f786d6c2076657273696f6e3d2231",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 300,
+          "height": 255,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; primary pages and actual public artwork verified. Full computer-use search flow not exercised by this sub-audit.",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Typewolf",
+      "url": "https://www.typewolf.com/",
+      "browse_url": "https://www.typewolf.com/all-sites",
+      "sample_page_url": "https://www.typewolf.com/site-of-the-day/daylight-health",
+      "sample_media_url": "https://www.typewolf.com/assets/img/sotd/2025-12-14-big.jpg",
+      "coverage": "Website typography and font pairings",
+      "navigation": "All Sites archive, font pages, popularity lists and links between typefaces and featured websites.",
+      "access": "Public Daylight site-of-the-day case and large screenshot returned 200/206 without login/payment.",
+      "limitations": "Paid lookbooks/checklists are separate. Native keyword search was not verified; official site suggests searching the web with Typewolf + font name. Sample entry dates December 2025.",
+      "evidence_urls": [
+        "https://www.typewolf.com/",
+        "https://www.typewolf.com/all-sites",
+        "https://www.typewolf.com/site-of-the-day/daylight-health"
+      ],
+      "weight": 1,
+      "status": "pass",
+      "checked_date": "2026-11-11",
+      "media_verification": {
+        "url": "https://www.typewolf.com/assets/img/sotd/2025-12-14-big.jpg",
+        "status": 206,
+        "content_type": "image/jpeg",
+        "sample_bytes": 512,
+        "signature_hex": "ffd8ffe000104a464946000101000001",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1500,
+          "height": 1260,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; primary pages and actual public artwork verified. Full computer-use search flow not exercised by this sub-audit.",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Visuelle",
+      "url": "https://visuelle.co.uk/",
+      "browse_url": "https://visuelle.co.uk/",
+      "sample_page_url": "https://visuelle.co.uk/magmae/",
+      "sample_media_url": "https://visuelle.b-cdn.net/wp-content/uploads/2026/11/At-Magmae-05.png",
+      "coverage": "Graphic design, typography, identities, editorial, digital and motion",
+      "navigation": "Search field and category controls: Digital, Graphic Design, Illustration, Motion, Typography and others; project feed.",
+      "access": "Public homepage and complete Magmæ feature accessible without login/payment, with large artwork and Vimeo links.",
+      "limitations": "Raw response was gzip-encoded despite default Python decoding; decompress it or use a browser. Image format is negotiated: sampled .png URL returned WebP.",
+      "evidence_urls": [
+        "https://visuelle.co.uk/",
+        "https://visuelle.co.uk/magmae/"
+      ],
+      "weight": 1,
+      "status": "pass",
+      "checked_date": "2026-11-11",
+      "media_verification": {
+        "url": "https://visuelle.b-cdn.net/wp-content/uploads/2026/11/At-Magmae-05.png",
+        "status": 206,
+        "content_type": "image/webp",
+        "sample_bytes": 512,
+        "signature_hex": "52494646265c0000574542505650384c",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 2000,
+          "height": 1333,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; primary pages and actual public artwork verified. Full computer-use search flow not exercised by this sub-audit.",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Branding Style Guides",
+      "url": "https://brandingstyleguides.com/",
+      "browse_url": "https://brandingstyleguides.com/guide/",
+      "sample_page_url": "https://brandingstyleguides.com/guide/landaid/",
+      "sample_media_url": "https://brandingstyleguides.com/wp-content/guidelines/2026/09/LandAid-2025-1-1000x563.jpg",
+      "coverage": "Brand identity guidelines, logo standards and visual manuals",
+      "navigation": "Browse catalogue; filters/directory by A–Z, language, publication year and designer; search.",
+      "access": "Public directory and LandAid guide detail returned 200; large manual-cover preview returned 206 without login/payment.",
+      "limitations": "The tested deliverable is a public preview image. PDF download access and reuse permissions were not tested. Favorites/sign-in is a separate feature.",
+      "evidence_urls": [
+        "https://brandingstyleguides.com/",
+        "https://brandingstyleguides.com/guide/",
+        "https://brandingstyleguides.com/guide/landaid/"
+      ],
+      "weight": 1,
+      "status": "pass",
+      "checked_date": "2026-11-11",
+      "media_verification": {
+        "url": "https://brandingstyleguides.com/wp-content/guidelines/2026/09/LandAid-2025-1-1000x563.jpg",
+        "status": 206,
+        "content_type": "image/jpeg",
+        "sample_bytes": 512,
+        "signature_hex": "ffd8ffe000104a464946000101000001",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1000,
+          "height": 563,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; primary pages and actual public artwork verified. Full computer-use search flow not exercised by this sub-audit.",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Design made in Germany",
+      "url": "https://www.designmadeingermany.de/",
+      "browse_url": "https://www.designmadeingermany.de/designpreis/gewinner/",
+      "sample_page_url": "https://www.designmadeingermany.de/2013/234709/",
+      "sample_media_url": "https://www.designmadeingermany.de/2013/wp-content/uploads/2026/07/MuM_EUDI-Wallet-DE_Brandmark-Construction_black-1024x1024-1.jpg",
+      "coverage": "Graphic and brand design, publications, typography, packaging, posters and UI",
+      "navigation": "Search and award-winner catalogue with Marken, Publikationen, Schriften, Verpackungen, Plakate and Illustrationen categories.",
+      "access": "Public winners catalogue and EUDI Wallet case readable without login/payment; project artwork returned 206 anonymously.",
+      "limitations": "German-language navigation. Actual project imagery may appear in CSS/picture data and metadata rather than the first img elements; avoid jury portraits and site chrome.",
+      "evidence_urls": [
+        "https://www.designmadeingermany.de/",
+        "https://www.designmadeingermany.de/designpreis/gewinner/",
+        "https://www.designmadeingermany.de/2013/234709/"
+      ],
+      "weight": 1,
+      "status": "pass",
+      "checked_date": "2026-11-11",
+      "media_verification": {
+        "url": "https://www.designmadeingermany.de/2013/wp-content/uploads/2026/07/MuM_EUDI-Wallet-DE_Brandmark-Construction_black-1024x1024-1.jpg",
+        "status": 206,
+        "content_type": "image/jpeg",
+        "sample_bytes": 512,
+        "signature_hex": "ffd8ffe10ffe4578696600004d4d002a",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1024,
+          "height": 1024,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; primary pages and actual public artwork verified. Full computer-use search flow not exercised by this sub-audit.",
+      "sample_media_type": "image",
+      "batch": 2
+    },
+    {
+      "name": "Inspiration Grid",
+      "url": "https://theinspirationgrid.com/",
+      "browse_url": "https://theinspirationgrid.com/category/ui-design/",
+      "sample_page_url": "https://theinspirationgrid.com/audibaubles-animated-christmas-magic-by-sennep/",
+      "sample_media_url": "https://inspgr.id/app/uploads/2024/12/motion-audibaubles-feature.gif",
+      "coverage": "UI/UX, logos, branding, typography, print, packaging and motion",
+      "navigation": "Keyword search and discipline archives including UX & UI Design, Logo Design, Branding, Print Design, Typography and Video & Motion.",
+      "access": "Public category and complete Audibaubles project returned 200 without login/payment; actual project GIF returned 206.",
+      "limitations": "Broad creative publication: choose design categories to avoid industrial design and shopping/editorial posts. Sample animated GIF is a project preview; externally embedded videos are separate.",
+      "evidence_urls": [
+        "https://theinspirationgrid.com/",
+        "https://theinspirationgrid.com/category/ui-design/",
+        "https://theinspirationgrid.com/audibaubles-animated-christmas-magic-by-sennep/"
+      ],
+      "weight": 1,
+      "status": "pass",
+      "checked_date": "2026-11-11",
+      "media_verification": {
+        "url": "https://inspgr.id/app/uploads/2024/12/motion-audibaubles-feature.gif",
+        "status": 206,
+        "content_type": "image/gif",
+        "sample_bytes": 512,
+        "signature_hex": "4749463839617805dc03c40000d05337",
+        "access_control_allow_origin": null,
+        "neutral_browser_load": {
+          "loaded": true,
+          "width": 1400,
+          "height": 988,
+          "kind": "image",
+          "context": "Firefox about:blank; video check loads metadata"
+        }
+      },
+      "computer_use_assessment": "Suitable candidate for normal browser discovery; primary pages and actual public artwork verified. Full computer-use search flow not exercised by this sub-audit.",
+      "sample_media_type": "image",
+      "batch": 2
+    }
+  ],
+  "validation": "23 first-batch images decoded in Firefox; 29 second-batch images decoded and 1 second-batch video loaded metadata. Sample-based technical availability checks, not production integration or reuse permission.",
+  "weekly_remaining_percent_last_observed": 60
+}
