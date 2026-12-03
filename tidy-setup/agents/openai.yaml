@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tidy Setup"
+  short_description: "Audit coding-agent instructions, rules, and skills for conflicts and cruft"
+  default_prompt: "Use $tidy-setup to audit my project and user instructions, rules, installed skills, and recent session logs for conflicts, stale references, and outdated workarounds."

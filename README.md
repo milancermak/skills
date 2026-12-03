@@ -12,4 +12,4 @@ Install the available skills from ~/projects/skills for this agent. Use its stan
 
 ## License
 
-[MIT](LICENSE).
+[MIT](LICENSE), unless a skill directory includes its own license file (for example, [`tidy-setup`](tidy-setup/LICENSE.md) is licensed under CC BY 4.0).
