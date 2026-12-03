@@ -1,0 +1,4 @@
+interface:
+  display_name: "McKinseyify"
+  short_description: "Rewrite content in client-ready McKinsey style"
+  default_prompt: "Use $mckinseyify to rewrite this draft, email, deck storyline, or project framing in top-down, client-ready McKinsey style."
