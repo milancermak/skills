@@ -54,7 +54,7 @@ Pick the **smallest** primitive that eliminates the concrete failure mode:
 | Callers bypassing a safe wrapper via raw stdlib/SDK | **Canonical chokepoint + static ban** | Funnel risky I/O through one audited module and forbid raw APIs in linter/AST rules with an explicit owner allowlist. |
 | Drift between OS backends, clients, or duplicate specs | **Typed IR lowering** | Compile one shared spec into a typed intermediate representation and exhaustively lower it to every target so missing parity breaks compilation. |
 
-For subtle language-specific enforcement traps (sealing, replay prevention, variance, silent discards, negative compile/type tests), load only the reference that applies: [references/rust.md](./references/rust.md) or [references/typescript.md](./references/typescript.md).
+For subtle language-specific enforcement traps (sealing, replay prevention, variance, silent discards, negative compile/type tests), load only the reference that applies: [references/rust.md](./references/rust.md), [references/typescript.md](./references/typescript.md), or [references/swift.md](./references/swift.md).
 
 ## Anti-Goodhart and ratchet discipline
 
